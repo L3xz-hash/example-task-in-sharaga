@@ -1,4 +1,5 @@
-import os
+﻿import os
+import random
 import time
 try:
     import yfinance
